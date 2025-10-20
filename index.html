@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern bakery</title>
+    <link rel="stylesheet" href="./scss/main.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <nav class="header-nav">
+                    <a href="#">
+                        <img src="./img/logo.svg" alt="logo">
+                    </a>
+                    <ul class="header-menu">
+                        <li> <a href="#" class="menu-links">Our traditions</a></li>
+                        <li> <a href="#" class="menu-links">Chefs</a></li>
+                        <li> <a href="#" class="menu-links">Formats</a></li>
+                        <li> <a href="#" class="menu-links">Contacts</a></li>
+                    </ul>
+                </nav>
+                <button type="button" class="header-button button modal-btn__open">Callback</button>
+                <button class="header-burger menu-btn__open" type="button">
+                    <svg width="24" height="24">
+                        <use href="./img/icons.svg#icon-menu"></use>
+                    </svg>
+                </button>
+                <div class="mobile-menu">
+                    <button class="mobile-menu__btn-close menu-btn__close" type="button"></button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <h1 class="hero-title"><span class="accent">Modern</span> Bakery</h1>
+            </div>
+        </section>
+        <section class="advantages-section" id="advantages-section">
+            <div class="container">
+                <h2 class="visually-hidden">Advantages</h2>
+                <ul class="advantages-list">
+                    <li class="advantages-item">Strong demand in the market</li>
+                    <li class="advantages-item">Budget-friendly formats</li>
+                    <li class="advantages-item">Experienced management team</li>
+                </ul>
+            </div>
+        </section>
+        <section class="section traditions-section" id="traditions-section">
+            <div class="container">
+                <div class="traditions-container">
+                    <div class="traditions-content">
+                        <h2 class="section-title traditions-title ">New traditions format</h2>
+                        <p class="traditions-text">
+                            <span class="brand uppercase">shop bakery</span> - the bakery which tooked all the best, saved traditional
+                            pastry's taste and naturalness of the ingredients
+                        </p>
+                        <p class="traditions-text limited">We work as the most famous networks - <br>
+                            <span class="brand"> 5 minutes and order is ready.</span> Also our bakeries have stylish design <br> and high quality
+                            of service!
+                        </p>
+                    </div>
+                    <img class="baker-image" src="./img/bakerman.png" alt="bakerman">
+                </div>
+            </div>
+        </section>
+        <section class="section" id="chefs-section">
+            <div class="container">
+                <h2 class="section-title chefs-title centered">Our best <br><span>chefs</span></h2>
+                <ul class="chefs-list">
+                    <li class="chef-card">
+                        <article class="chef-info">
+                            <div class="image-block">
+                                <img class="chef-image" src="./img/baker-anastasia.jpg" alt="Anastasia">
+                            </div>
+                            <div class="chef-description">
+                                <h3 class="chef-title">Anastasia</h3>
+                                <div class="chef-text">
+                                    <p>Hi, I'm Anastasia!</p>
+                                    <p>It's been 10 years, I've been lighting
+                                        interesting and tasty ideas in life.</p>
+                                    <p>I will bake for you
+                                        the most delicious products!</p>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                    <li class="chef-card">
+                        <article class="chef-info">
+                            <div class="imafge-block">
+                                <img class="chef-image" src="./img/baker-david.jpg" alt="David">
+                            </div>
+                            <div class="chef-description">
+                                <h3 class="chef-title">David</h3>
+                                <div class="chef-text">
+                                    <p>Hello, I'm David!</p>
+                                    <p>I have over 18 years of experiense as a confectioner. SHOP BAKERY is our love, which we share with you
+                                        every time through our pastries!</p>
+                                    <p>I will make a unique filling for you for any taste!</p>
+                                </div>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="section" id="formats-section">
+            <div class="container">
+                <h2 class="section-title formats-title centered">Formats</h2>
+                <div class="formats-slider">
+                    <button class="carousel-button prev">
+                        <svg class="carousel-arrow" width="16" height="16">
+                            <use href="./img/icons.svg#icon-arrow"></use>
+                        </svg>
+                    </button>
+                    <div class="formats-container swiper-container">
+                        <ul class="swiper-wrapper">
+                            <li class="swiper-slide">
+                                <article class="format-card">
+                                    <img class="format-image" src="./img/format-walrus.jpg" alt="Format Walrus">
+                                    <h3 class="format-title">Walrus</h3>
+                                    <div class="format-text">
+                                        <p>Area: up to 120 m2</p>
+                                        <p>Menu: advanced menu</p>
+                                        <p>Staff: 2 cashiers, 2 bakers, 2 baker's assistants, 2 general waiters</p>
+                                        <p>Seats: available</p>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="swiper-slide">
+                                <article class="format-card">
+                                    <img class="format-image" src="./img/format-horseshoe.jpg" alt="Format Horseshoe">
+                                    <h3 class="format-title">Horseshoe</h3>
+                                    <div class="format-text">
+                                        <p>Area: up to 25 m2</p>
+                                        <p>Menu: popular menu items</p>
+                                        <p>Staff: 2 cashiers, 2 bakers, 1 baker's assistant</p>
+                                        <p>Seats: none</p>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="formats-item swiper-slide">
+                                <article class="format-card">
+                                    <img class="format-image" src="./img/format-handlebar.jpg" alt="Format Handlebar">
+                                    <h3 class="format-title">Handlebar</h3>
+                                    <div class="format-text">
+                                        <p>Area: up to 15 m2</p>
+                                        <p>Menu: popular menu items</p>
+                                        <p>Staff: 1 salesperson, 1 baker, 1 baker's assistant</p>
+                                        <p>Seats: none</p>
+                                    </div>
+                                </article>
+                            </li>
+                            <li class="swiper-slide">
+                                <article class="format-card">
+                                    <img class="format-image" src="./img/format-walrus.jpg" alt="Format Walrus">
+                                    <h3 class="format-title">Walrus</h3>
+                                    <div class="format-text">
+                                        <p>Area: up to 120 m2</p>
+                                        <p>Menu: advanced menu</p>
+                                        <p>Staff: 2 cashiers, 2 bakers, 2 baker's assistants, 2 general waiters</p>
+                                        <p>Seats: available</p>
+                                    </div>
+                                </article>
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="carousel-button next">
+                        <svg class="carousel-arrow right" width="16" height="16">
+                            <use href="./img/icons.svg#icon-arrow"></use>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section class="section contact-section" id="contact-section">
+            <div class="container">
+                <div class="contact-container">
+                    <div class="contact-form__wrapper">
+                        <h2 class="section-title contact-title">Join to our bakery network</h2>
+                        <p>Fill out the form so we can contact you!</p>
+                        <form name="contact-form" autocomplete="off" novalidate>
+                            <div class="form-field">
+                                <label class="form-label visually-hidden" for="user-name">Name</label>
+                                <input class="form-input" type="text" id="user-name" name="user-name" placeholder="Name" required>
+                            </div>
+                            <div class="form-field">
+                                <label class="form-label visually-hidden" for="user-tel">Phone</label>
+                                <input class="form-input" type="tel" name="user-tel" id="user-tel" placeholder="Phone">
+                            </div>
+                            <div class="form-field">
+                                <label class="form-label visually-hidden" for="user-email">Email</label>
+                                <input class="form-input" type="email" name="user-email" id="user-email" placeholder="Email">
+                            </div>
+                            <button class="button form-button" type="submit">Callback</button>
+                            <p class="form-terms">
+                                By submitting, I agree to the
+                                <a class="form-terms__link" href="#">privacy policy</a>
+                            </p>
+                        </form>
+                    </div>
+                    <div class="contact-map__wrapper">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d45713.27494854526!2d-79.37649799097947!3d43.85681393957088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d4d4520c8b4cfd%3A0x9693c6614f729b4b!2sPanera%20Bread!5e0!3m2!1sru!2sca!4v1701195341661!5m2!1sru!2sca"
+                            width="600" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+       <div class="container">
+        <div class="footer-container">
+            <nav class="footer-nav">
+                <div class="footer-logo">
+                    <a href="#">
+                        <img src="./img/logo.svg" alt="logo">
+                    </a>
+                </div>
+                <ul class="footer-menu">
+                    <li> <a href="#" class="menu-links">Our traditions</a></li>
+                    <li> <a href="#" class="menu-links">Chefs</a></li>
+                    <li> <a href="#" class="menu-links">Formats</a></li>
+                    <li> <a href="#" class="menu-links">Contacts</a></li>
+                </ul>
+            </nav>
+            <address class="footer-address">
+                <ul class="address-list">
+                    <li><a class="address-link" href="tel:+16470000000" target="_blank">+1 647 000 00 00</a></li>
+                    <li><a class="address-link" href="mailto:shopbakery@gmail.com" target="_blank">shopbakery@gmail.com</a></li>
+                    <li><a class="address-link" href="https://maps.app.goo.gl/AFewE3TcktSX3ZMc6" target="_blank">3987 Hwy 7 Unit 1,<br>
+                            Markham, ON L3R 5M6</a></li>
+                    <li class="social-items">
+                        <a class="address-social" href="#">
+                            <svg class="address-icon" width="32" height="32">
+                                <use href="./img/icons.svg#icon-facebook"></use>
+                            </svg>
+                        </a>
+                        <a class="address-social" href="#">
+                            <svg class="address-icon" width="32" height="32">
+                                <use href="./img/icons.svg#icon-instagram"></use>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+                <div class="address-info">
+                    <a class="address-link" href="#" target="_blank">Policy</a>
+                    <p class="address-copyright">© 2023, Shop Bakery</p>
+                </div>
+            </address>
+        </div>
+       </div>
+    </footer>
+    <!-- <div class="backdrop"> -->
+        <div class="modal">
+            <button class="modal-btn__close"></button>
+            <h2 class="modal-title">Order a call</h2>
+            <p class="modal-description">Leave your order and our specialist will call you!</p>
+            <form name="modal-form" autocomplete="off" novalidate>
+                <div class="form-field">
+                    <label class="form-label visually-hidden" for="user-name">Name</label>
+                    <input class="form-input" type="text" id="user-name" name="user-name" placeholder="Name" required>
+                </div>
+                <div class="form-field">
+                    <label class="form-label visually-hidden" for="user-tel">Phone</label>
+                    <input class="form-input" type="tel" name="user-tel" id="user-tel" placeholder="Phone">
+                </div>
+                <div class="form-field">
+                    <label class="form-label visually-hidden" for="user-email">Email</label>
+                    <input class="form-input" type="email" name="user-email" id="user-email" placeholder="Email">
+                </div>
+                <button class="button form-button" type="submit">Callback</button>
+                <p class="form-terms">
+                    By submitting, I agree to the 
+                    <a class="form-terms__link" href="#">privacy policy</a>
+                </p>
+            </form>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./js/mobile-menu.js"></script>
+    <script src="./js/modal.js"></script>
+    <script src="./js/formats-slider.js"></script>
+</body>
+</html>
